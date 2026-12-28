@@ -1,3 +1,12 @@
+## [0.1.19](https://github.com/kongnet/chem/compare/v0.1.18...v0.1.19) (2026-02-17)
+
+
+### :white_check_mark:
+
+* 100% tests covage ([692d3e0](https://github.com/kongnet/chem/commit/692d3e0f66661165855473b3830f191475600084))
+
+
+
 ## [0.1.18](https://github.com/kongnet/chem/compare/v0.1.17...v0.1.18) (2025-01-16)
 
 

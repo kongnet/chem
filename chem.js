@@ -5,13 +5,14 @@ let chemSymbol =
     ','
   )
 function expandElm (elm) {
-  const regex = /\(([^)]+)\)(\d*)/
-  return elm
-    .replace(regex, (match, group, count) => {
-      count = +count || 1 // default 1
-      return group.repeat(count)
+  const regex = /\(([^()]*)\)(\d*)/g
+  while (elm.includes('(')) {
+    elm = elm.replace(regex, (match, group, count) => {
+      const n = +count || 1
+      return group.repeat(n)
     })
-    .replace(/\(|\)/g, '')
+  }
+  return elm
 }
 function chemEq2Matrix (chemStr) {
   let eqArr = chemStr.replace(/ +/g, '').split(/(\->|=|\-|→)/g)

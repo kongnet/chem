@@ -6,7 +6,8 @@ yarn-debug.log*
 yarn-error.log*
 test/unit/coverage/
 cheerio/
-test??.js
+test*.js
+*.html
 # Editor directories and files
 .idea
 .vscode
