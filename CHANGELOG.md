@@ -1,3 +1,17 @@
+## [0.1.21](https://github.com/kongnet/chem/compare/v0.1.20...v0.1.21) (2026-12-28)
+
+
+
+
+## [0.1.20](https://github.com/kongnet/chem/compare/v0.1.19...v0.1.20) (2026-12-28)
+
+
+### :zap:
+
+* multiple bracket pairs ([3dc989c](https://github.com/kongnet/chem/commit/3dc989c827b3942e6231dff10b3a06349db413b7))
+
+
+
 ## [0.1.19](https://github.com/kongnet/chem/compare/v0.1.18...v0.1.19) (2026-02-17)
 
 
